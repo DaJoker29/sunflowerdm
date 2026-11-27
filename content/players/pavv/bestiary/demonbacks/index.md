@@ -11,7 +11,13 @@ layout = "bestiary"
 
 ## Description
 
-Demonbacks are mutant gorillas, the result of fiendish experimentation. They can generate electricity to shock their adversaries. They roam dense, primal forests in packs, their malevolent presence and sparking fur serving as an eerie reminder of the supernatural forces lurking within the natural world.
+Demonbacks are mutant gorillas, the result of fiendish experimentation upon the native wildlife of Pavv. Resembling silverback gorillas, they can generate electricity to shock their adversaries, their fur aglow with crackling arcs. They roam dense jungles and primal forests in packs, aggressively defending their territory.
+
+## Corruption
+
+Feral Demonbacks are only partially corrupted. They retain more beastlike behavior, including moments of fear and an instinct for self-preservation.
+
+Fully corrupted Demonbacks embody the full extent of their fiendish nature, driven to inflict pain and suffering.
 
 ## Monster Parts
 

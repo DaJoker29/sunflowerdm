@@ -279,7 +279,7 @@
       const context = document.createElement("span");
       context.className = "search-result-context";
       const contextText = [entry.kind, entry.portal, ...entry.sections.map((item) => item.title), entry.series]
-        .filter((part) => part && part !== entry.title).join(" · ");
+        .filter((part) => part && part !== entry.title).join(" • ");
       highlight(context, contextText, matchRanges(contextText, pattern));
       link.append(title, context);
       if (entry.description) {

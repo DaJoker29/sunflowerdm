@@ -1,0 +1,29 @@
+{{ define "main" }}
+  {{ $illustration := .Resources.Get (.Params.image | default "") }}
+  <article>
+    <header class="intro">
+      <h1>{{ .Title }}</h1>{{ partial "page-badge.html" . }}
+      <p class="updated">{{ .Params.itemType }}{{ with .Params.rarity }} • {{ . }}{{ end }} • {{ if .Params.magical }}Magical{{ else }}Nonmagical{{ end }}</p>
+    </header>
+    <div class="bestiary-entry">
+      <div class="prose">
+        {{ if or .Params.uses .Params.duration .Params.popularAmong }}
+          <dl>
+            {{ with .Params.uses }}<dt><strong>Uses</strong></dt><dd>{{ . }}</dd>{{ end }}
+            {{ with .Params.duration }}<dt><strong>Duration</strong></dt><dd>{{ . }}</dd>{{ end }}
+            {{ with .Params.popularAmong }}<dt><strong>Popular Among</strong></dt><dd>{{ delimit . ", " " and " }}.</dd>{{ end }}
+          </dl>
+        {{ end }}
+        {{ .Content }}
+      </div>
+      {{ with $illustration }}
+        {{ $preview := .Fit "960x960 webp q84" }}
+        <aside class="bestiary-media" aria-label="Item artwork">
+          <a class="image-preview" data-image-preview href="{{ .RelPermalink }}" aria-label="View full-size image{{ with $.Params.imageAlt }}: {{ . }}{{ end }}">
+            <img src="{{ $preview.RelPermalink }}" alt="{{ $.Params.imageAlt }}" width="{{ $preview.Width }}" height="{{ $preview.Height }}">
+          </a>
+        </aside>
+      {{ end }}
+    </div>
+  </article>
+{{ end }}

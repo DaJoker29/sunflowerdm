@@ -1111,7 +1111,7 @@ ul.update-list {
   overflow-wrap: anywhere;
 }
 .article-meta > * + *::before {
-  content: "·" / "";
+  content: "•" / "";
   margin-inline-end: 0.55rem;
 }
 .article-series {

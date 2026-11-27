@@ -7,7 +7,7 @@ aliases = ['/players/campaigns/']
   recruiting = true
 
 [[params.openGames]]
-  title = "Ashes of the Undying · Table 1"
+  title = "Ashes of the Undying • Table 1"
   image = "ashes-banner.png" # Filename beside this campaign file.
   imageAlt = "Banner for the Ashes of the Undying campaign"
   recruiting = true
@@ -16,7 +16,7 @@ aliases = ['/players/campaigns/']
   roll20URL = "https://app.roll20.net/lfg/listing/452697/ashes-of-the-undying-weekly-5e-campaign-levels-3-8-15-dollars-slash-session"
 
 [[params.openGames]]
-  title = "Ashes of the Undying · Table 2"
+  title = "Ashes of the Undying • Table 2"
   image = "ashes-banner.png" # Filename beside this campaign file.
   imageAlt = "Banner for the Ashes of the Undying campaign"
   recruiting = true

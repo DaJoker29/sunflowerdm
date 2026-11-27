@@ -1,5 +1,5 @@
 +++
 title = "Random Generators"
-description = "Generate names, places, and other details for your next session."
+description = "Generators to help you prep your next session or improvise at the table."
 weight = 10
 +++

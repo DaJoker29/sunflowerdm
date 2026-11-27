@@ -11,6 +11,16 @@ layout = "bestiary"
 
 For lore and harvestable parts, see [Demonbacks in the Pavv Bestiary]({{< relref "/players/pavv/bestiary/demonbacks" >}}).
 
+## Tactics
+
+Demonbacks coordinate their attacks in packs, using their numbers to overwhelm opponents. They employ hit-and-run tactics, closing in for a flurry of powerful physical attacks before retreating into the cover of the jungle. Their ability to generate and manipulate electricity can catch foes off guard.
+
+When portraying the variants, distinguish their behavior: **feral Demonbacks** retain an instinct for self-preservation and can show fear, while **fully corrupted Demonbacks** are driven to inflict pain and suffering.
+
+## Encounter Introduction
+
+> The air crackles with energy. Through the shadows, you catch glimpses of a massive beast with fur aglow with electricity. Its eyes spark with malice as monstrous fists pound its chest, sending lightning arcing from its fur.
+
 ## Combat Recommendations
 
 | Tier | Feral | Corrupted |
